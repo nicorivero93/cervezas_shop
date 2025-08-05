@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo" class="logo-navbar">
+    </div>
+    <div class="navbar-center">
+      <a href="/" class="nav-link">Inicio</a>
+      <span class="nav-separator">|</span>
+      <a href="/nosotros" class="nav-link">¿Quiénes somos?</a>
+      <span class="nav-separator">|</span>
+      <a href="/contacto" class="nav-link">Contacto</a>
+    </div>
+    <div class="navbar-right">
+      <a href="/checkout" class="nav-link">🛒 <span id="carrito-contador">0</span></a>
+    </div>
+  </nav>
+
+  <h1 class="titulo">Cómo llegar</h1>
+  <div style="text-align: center; padding: 2rem;">
+    <p>Estamos en Av. Díaz Vélez 3984, C1200 Cdad. Autónoma de Buenos Aires.</p>
+    <iframe src="https://www.google.com/maps?q=Av+Díaz+Vélez+3984,+CABA,+Buenos+Aires&output=embed"
+            width="50%" height="400" style="border:0;" allowfullscreen>
+    </iframe>
+  </div>
+
+  <div style="text-align: center; margin-top: 2rem;">
+    <h3>Seguinos en redes</h3>
+    <a href="https://instagram.com" target="_blank" class="nav-link">
+      <i class="fab fa-instagram"></i> Instagram
+    </a> |
+    <a href="https://youtube.com" target="_blank" class="nav-link">
+      <i class="fab fa-youtube"></i> YouTube
+    </a> |
+    <a href="https://twitter.com" target="_blank" class="nav-link">
+      <i class="fab fa-twitter"></i> Twitter
+    </a> |
+    <a href="https://facebook.com" target="_blank" class="nav-link">
+      <i class="fab fa-facebook"></i> Facebook
+    </a> |
+    <a href="https://tiktok.com" target="_blank" class="nav-link">
+      <i class="fab fa-tiktok"></i> TikTok
+    </a>
+  </div>
+
+</body>
+</html>

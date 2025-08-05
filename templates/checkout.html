@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Finalizar Pedido</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-left">
+      <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo" class="logo-navbar">
+    </div>
+    <div class="navbar-center">
+      <a href="/" class="nav-link">Inicio</a>
+      <span class="nav-separator">|</span>
+      <a href="/nosotros" class="nav-link">¿Quiénes somos?</a>
+      <span class="nav-separator">|</span>
+      <a href="/contacto" class="nav-link">Contacto</a>
+    </div>
+    <div class="navbar-right">
+      <a href="/checkout" class="nav-link">🛒 <span id="carrito-contador">0</span></a>
+    </div>
+  </nav>
+
+  <h1 style="text-align: center">Finalizar Pedido</h1>
+
+  <div class="checkout-container">
+    <div id="carrito-detalle"></div>
+
+    <h3>Datos del Comprador</h3>
+    <input type="text" id="nombreUsuario" placeholder="Nombre">
+    <input type="text" id="telefonoUsuario" placeholder="Teléfono">
+    <input type="email" id="correoUsuario" placeholder="Correo">
+    <h5>Recuerde aguarda la confirmación por WhatsApp una vez Envie el Mensaje</h5>
+    <button onclick="enviarPorWhatsapp()">Enviar pedido</button>
+  </div>
+
+  <script>
+    let carrito = JSON.parse(sessionStorage.getItem("carrito")) || {};
+
+    function renderizarCheckout() {
+      const contenedor = document.getElementById("carrito-detalle");
+      contenedor.innerHTML = "";
+      Object.entries(carrito).forEach(([nombre, cantidad]) => {
+        const div = document.createElement("div");
+        div.innerHTML = `
+          <li>
+            ${nombre} x <input type="number" min="1" max="10" value="${cantidad}" onchange="cambiarCantidad('${nombre}', this.value)">
+          </li>
+        `;
+        contenedor.appendChild(div);
+      });
+    }
+
+    function cambiarCantidad(nombre, valor) {
+      const cantidad = parseInt(valor);
+      if (cantidad > 0 && cantidad <= 10) {
+        carrito[nombre] = cantidad;
+        sessionStorage.setItem("carrito", JSON.stringify(carrito));
+      }
+    }
+
+    function enviarPorWhatsapp() {
+      const nombre = document.getElementById("nombreUsuario").value.trim();
+      const telefono = document.getElementById("telefonoUsuario").value.trim();
+      const correo = document.getElementById("correoUsuario").value.trim();
+
+      if (!nombre || !telefono || !correo) {
+        alert("Por favor, completá todos tus datos.");
+        return;
+      }
+
+      if (Object.keys(carrito).length === 0) {
+        alert("Tu carrito está vacío.");
+        return;
+      }
+
+      const detalle = Object.entries(carrito)
+        .map(([cerveza, cantidad]) => `- ${cerveza}: ${cantidad}`)
+        .join("\n");
+
+      const mensaje = `Hola, quiero hacer un pedido:\n${detalle}\n\nDatos del comprador:\nNombre: ${nombre}\nWhatsApp: ${telefono}\nCorreo: ${correo}`;
+      const numeroDestino = "1135160074";
+      const url = `https://wa.me/${numeroDestino}?text=${encodeURIComponent(mensaje)}`;
+
+      window.open(url, "_blank");
+    }
+
+    renderizarCheckout();
+  </script>
+</body>
+</html>

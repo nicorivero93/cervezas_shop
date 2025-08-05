@@ -1,0 +1,163 @@
+/* General */
+body {
+  background-color: #111;
+  color: #eee;
+  font-family: sans-serif;
+  position: relative;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0 2rem;
+  box-sizing: border-box;
+}
+
+.titulo {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url("img/marca_agua.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 30%;
+  opacity: 0.05;
+  z-index: 0;
+}
+
+* {
+  position: relative;
+  z-index: 1;
+}
+
+.titulo-principal {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #222;
+  padding: 10px 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo-navbar {
+  height: 40px;
+}
+
+.navbar-left, .navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  color: #ccc;
+}
+
+/* Carrusel */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  margin: auto;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  gap: 30px;
+}
+
+.carousel-viewport {
+  width: 960px; /* 3 cards de 300px + margen */
+  overflow: hidden;
+}
+
+.carousel-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem;
+  overflow: hidden;
+}
+
+.card {
+  flex: 0 0 300px;
+  background: #222;
+  border: 1px solid #444;
+  padding: 1rem;
+  border-radius: 8px;
+  box-sizing: border-box;
+  min-width: 300px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #555;
+  color: white;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+}
+
+.carousel-btn {
+  background: #333;
+  color: white;
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 1001;
+}
+
+
+.carousel-btn.left {
+  margin-right: 10px;
+}
+
+.carousel-btn.right {
+  margin-left: 10px;
+}
+
+/* Checkout */
+.checkout-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  background: #222;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000;
+  opacity: 0.85;
+}
+
+.checkout-container input {
+  display: block;
+  margin: 0.5rem 0;
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background: #111;
+  color: white;
+}

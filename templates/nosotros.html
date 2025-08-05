@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>¿Quiénes somos?</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo" class="logo-navbar">
+    </div>
+    <div class="navbar-center">
+      <a href="/" class="nav-link">Inicio</a>
+      <span class="nav-separator">|</span>
+      <a href="/nosotros" class="nav-link">¿Quiénes somos?</a>
+      <span class="nav-separator">|</span>
+      <a href="/contacto" class="nav-link">Contacto</a>
+    </div>
+    <div class="navbar-right">
+      <a href="/checkout" class="nav-link">🛒 <span id="carrito-contador">0</span></a>
+    </div>
+  </nav>
+
+<h1 class="titulo">¿Quiénes somos?</h1>
+<div style="padding: 2rem; max-width: 800px; margin: auto; text-align: center;">
+  <p>Somos una tienda especializada en cervezas artesanales. Nuestro objetivo es ofrecer productos únicos de las mejores microcervecerías del país. Valoramos la cultura cervecera, la comunidad y el sabor auténtico.</p>
+  <p>Te invitamos a conocernos, probar nuestras cervezas y compartir buenos momentos.</p>
+</div>
+
+</body>
+</html>

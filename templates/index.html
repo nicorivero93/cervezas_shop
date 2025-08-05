@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda de Cervezas</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='img/favicon.ico') }}">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-left">
+      <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo" class="logo-navbar">
+    </div>
+    <div class="navbar-center">
+      <a href="/" class="nav-link">Inicio</a>
+      <span class="nav-separator">|</span>
+      <a href="/nosotros" class="nav-link">¿Quiénes somos?</a>
+      <span class="nav-separator">|</span>
+      <a href="/contacto" class="nav-link">Contacto</a>
+    </div>
+    <div class="navbar-right">
+      <a href="/checkout" class="nav-link">🛒 <span id="carrito-contador">0</span></a>
+    </div>
+  </nav>
+
+<h1 class="titulo">Tienda de Cervezas</h1>
+
+<div class="carousel-wrapper">
+  <button class="carousel-btn left" onclick="scrollGaleria(-1)">❮</button>
+  <div class="carousel-viewport">
+    <div id="galeria" class="carousel-track"></div>
+  </div>
+  <button class="carousel-btn right" onclick="scrollGaleria(1)">❯</button>
+</div>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>

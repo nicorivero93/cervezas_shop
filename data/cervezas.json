@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "nombre": "STOUT - Desayuno de Campeones - Darwin",
+    "imagen": "img/stout.jpg",
+    "descripcion": "Un remolino de tostado, café (resultado de un cold brew de granos Brasil Catuai), chocolate amargo y leves notas dulces (gracias a un sutil agregado de lactosa) que se mezclan en un equilibrio intenso pero muy fácil de tomar. Casi no lleva etiqueta, porque quisimos dejar que el líquido hable por sí mismo, y claramente tiene mucho para contar."
+  },
+  {
+    "id": 2,
+    "nombre": "IPA - Fuerte al Medio - Darwin",
+    "imagen": "img/ipa.jpg",
+    "descripcion": "Lúpulos Bravo, Cryo Citra y Simcoe agregado en cantidades generosas (17 gr/litro) resultan en una cerveza que no falla. Esta vez, apuntamos fuerte al medio. El resultado? Una cerveza de amargor y aroma intenso, pero con buena tomabilidad y sensación fresca. Ideal para amantes de las cervezas bien lupuladas!"
+  },
+  {
+    "id": 3,
+    "nombre": "HAZY - Fin del Mundo - Darwin",
+    "imagen": "img/hazy.jpg",
+    "descripcion": "Un estilo bien Argentino con una vuelta de tuerca original, para potenciar el aroma y sabor de estos excelentes lúpulos Argentinos (Patagonia Passion, H-OPI y Victoria), que han evolucionado sorprendentemente en la última década. Una cerveza que te lleva a esas tierras fantásticas de la Patagonia Argentina en un viaje sin retorno"
+  },
+{
+    "id": 4,
+    "nombre": "GERMAN PILS - Travesía - Darwin",
+    "imagen": "img/germanpils.jpg",
+    "descripcion": "Cerveza lager de edición limitada, elaborada en colaboración con CIBART . Una cerveza clásica alemana que viajó desde Alemania y se expandió por todo el mundo. Cerveza rubia liviana, de sabor limpio y de amagor moderado/bajo, con aroma lupulado."
+  },
+{
+    "id": 5,
+    "nombre": "DOBLE NEIPA - Origen - Darwin",
+    "imagen": "img/dobleneipa.jpg",
+    "descripcion": "Para los fanáticos del lúpulo, esta vez fuimos por una doble. Nuestra cerveza más lupulada a la fecha, con un perfil frutado y un cuerpo pleno y sedoso. Se puede compartir, no seas mezquino."
+  },
+{
+    "id": 6,
+    "nombre": "CREAME ALE - Chicago - Darwin",
+    "imagen": "img/creamale.jpg",
+    "descripcion": "Cerveza originaria de EEUU. Es un estilo ligero, refrescante y de gran tomabilidad. Con un poco más caracter que una lager, es una cerveza rubia, con ligera maltosidad en boca, amargor bajo y un final que invita a más."
+  },
+{
+    "id": 7,
+    "nombre": "HONEY - Monarca - Darwin",
+    "imagen": "img/honey.jpg",
+    "descripcion": "Una cerveza dorada con amargor bajo, de estilo Golden Ale, con agregado de miel de trébol blanco, manzanilla y coriandro, que hacen que sea sumamente atractiva desde el abanico aromático hasta el dulzor en boca."
+  },
+{
+    "id": 8,
+    "nombre": "IRISH - No Record - Darwin",
+    "imagen": "img/irish.jpg",
+    "descripcion": "Cerveza irlandesa de color rojizo oscuro pero transparente, con notas a caramelo y leve tostado en aroma y sabor, con un final seco que no empalaga. De amargor bajo, es una de las cervezas preferidas por el público argentino."
+  }
+
+
+]
